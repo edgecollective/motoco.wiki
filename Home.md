@@ -3,4 +3,4 @@
 - [App Note](https://www.infineon.com/dgdl/appnote_7182_V1_2.pdf?fileId=db3a304336724dc4013677a1f2e9477a)
 
 # TLE4269G
-- [Datasheet](https://www.infineon.com/cms/en/product/power/linear-voltage-regulator/linear-voltage-regulators-for-automotive-applications/tle4269g/)
+- [Datasheet](https://www.infineon.com/dgdl/Infineon-TLE4269-DS-v02_60-EN.pdf?fileId=5546d46259d9a4bf0159f96807553e57)
