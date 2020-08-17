@@ -11,6 +11,9 @@
 # IPD90N04S4-02
 - [Datasheet](https://www.mouser.com/datasheet/2/196/Infineon-IPD90N04S4_02-DS-v01_00-en-785360.pdf)
 
+# BAW56
+- [Datasheet](https://www.mouser.com/datasheet/2/916/BAV756S_BAW56_SER-1598295.pdf)
+
 # Useful footprints
 
 https://github.com/pointhi/HighPower-Mechaduino/tree/master/pcb
