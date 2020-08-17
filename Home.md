@@ -7,3 +7,6 @@
 
 # BC846B
 - [Datasheet](https://www.mouser.com/datasheet/2/916/BC846_SER-1598304.pdf)
+
+# IPD90N04S4-02
+- [Datasheet](https://www.mouser.com/datasheet/2/196/Infineon-IPD90N04S4_02-DS-v01_00-en-785360.pdf)
