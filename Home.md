@@ -11,6 +11,9 @@
 # ZMM12
 - [Datasheet](https://datasheetspdf.com/pdf-file/286723/DiodesIncorporated/ZMM12/1)
 
+# SER2011-202
+- [Datasheet](https://www.mouser.com/ProductDetail/Coilcraft/SER2011-202MLD?qs=zCSbvcPd3pZsQaP4m7Rcqg%3D%3D)
+
 # IPD90N04S4-02
 - [Datasheet](https://www.mouser.com/datasheet/2/196/Infineon-IPD90N04S4_02-DS-v01_00-en-785360.pdf)
 
