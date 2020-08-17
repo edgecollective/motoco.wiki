@@ -4,3 +4,6 @@
 
 # TLE4269G
 - [Datasheet](https://www.infineon.com/dgdl/Infineon-TLE4269-DS-v02_60-EN.pdf?fileId=5546d46259d9a4bf0159f96807553e57)
+
+# BC846B
+- [Datasheet](https://www.mouser.com/datasheet/2/916/BC846_SER-1598304.pdf)
